@@ -1,0 +1,117 @@
+/* sm 576px -  768px */
+/* @media screen and (min-width:576px) {
+        #carouselExample{
+        display:none;
+    }
+    
+    #carouselExample2{
+        display:block;
+}
+#carouselExample3{
+    display:none;
+} 
+}
+ 
+@media screen and (min-width:768px) {
+    #carouselExample{
+        display:none;
+    }
+    
+    #carouselExample2{
+        display:none;
+}
+#carouselExample3{
+    display:block;
+}
+} 
+
+@media screen and (min-width:992px) {
+    #carouselExample{
+        display:block;
+    }
+    
+    #carouselExample2{
+        display:none;
+}
+#carouselExample3{
+    display:none;
+}
+}  */
+/* xl 1200px - 1400px */
+/* @media screen and (min-width:1200px) {
+    #carouselExample{
+        display:block ;
+    }
+    #carouselExample2{
+        display:none ;
+    }
+}  */
+    /* xxl 1400px - ... */
+/* @media screen and (min-width:1400px) {
+
+} */
+
+/* 
+/* الموبايل والتابلت */
+ /* #carouselExample{
+    display:none;
+}
+
+#carouselExample2{
+    display:block;
+}  */
+
+/* من 992px وطالع */
+/* @media (min-width:992px){
+
+    #carouselExample{
+        display:block;
+    }
+
+    #carouselExample2{
+        display:none;
+    }
+
+}  */
+/* Mobile: أقل من 768px */
+#carouselExample {
+    display: none;
+}
+
+#carouselExample2 {
+    display: block;
+}
+
+#carouselExample3 {
+    display: none;
+}
+
+/* Tablet: من 768px إلى أقل من 992px */
+@media screen and (min-width: 768px) and (max-width: 991.98px) {
+    #carouselExample {
+        display: none;
+    }
+
+    #carouselExample2 {
+        display: none;
+    }
+
+    #carouselExample3 {
+        display: block;
+    }
+}
+
+/* Desktop: من 992px فأكثر */
+@media screen and (min-width: 992px) {
+    #carouselExample {
+        display: block;
+    }
+
+    #carouselExample2 {
+        display: none;
+    }
+
+    #carouselExample3 {
+        display: none;
+    }
+}

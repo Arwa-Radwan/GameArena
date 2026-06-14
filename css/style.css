@@ -1,0 +1,956 @@
+html{
+    scroll-behavior: smooth;
+}
+:root{
+    --main-color:#ADDA19;
+}
+.nav-link.active{
+    color: var(--main-color) !important;
+}
+::selection{
+    color: black;
+    background-color:#CBFE1C ;
+}
+body{
+    font-family: "Chakra Petch", sans-serif !important;
+}
+.my-nav{
+    position: fixed !important;
+    top: 0;
+    inset-inline: 0;
+    z-index: 200000;
+}
+.fa-bell:hover,
+.fa-message:hover{
+    color: var(--main-color);
+    cursor: pointer;
+}
+nav li a:hover{
+    color: var(--main-color) !important;
+}
+.gamed{
+    color: var(--main-color) !important;
+}
+.my-btn{
+    background-color: #CBFE1C;
+    color: black !important;
+    font-size: 16px;
+    font-family: sans-serif;
+    width: 100px;
+}
+#mainNav .sign .layer{
+    background: rgba(255,255,255,0.25);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+    transition:transform 0.2s ;
+}
+#mainNav .sign:hover .layer{
+    transform: translateX(0);
+    cursor: pointer;
+}
+/* .my-btn:hover{
+    background-color: #A4CD19 !important;
+} */
+/* ======header===== */
+header{
+    min-height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.9)), url(../images/cindbad.jpg) !important;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+header h1{
+    font-family: "Days One", sans-serif;
+    font-weight:700;
+    font-style: normal ;
+    font-size:3.75rem;
+    line-height: 70px;
+}
+
+.btn-watch{
+    width:12.5rem;
+    height:50px;
+    font-size:1rem;
+    color: var(--main-color);
+    border-width:2px !important;
+    border-color: var(--main-color) !important; 
+    border-radius: 10px;
+    /* transition:background-color 0.2s; */
+    transition: all 0.2s;
+    overflow: hidden;
+    /* z-index: 2; */
+}
+#header .btn-watch-wrapper:hover .btn-watch{
+    background-color: var(--main-color) !important;
+    color: #0D131D !important;
+}
+#header .btn-watch-wrapper .layer{
+    background: rgba(255,255,255,0.25);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+    transform: translateX(-100%);
+    transition:transform 0.2s ;
+    /* z-index: 1; */
+}
+#header .btn-watch-wrapper:hover .layer{
+    transform: translateX(0);
+    cursor: pointer;
+}
+.btn-start{
+    height:50px;
+    width:12.5rem;
+    font-size: 1rem;
+    color: black;
+    background-color:var(--main-color) !important;
+    border:2px solid var(--main-color) !important; 
+    border-radius: 10px;
+    transition:transform 0.2s ;
+}
+.btn-start:hover{
+    background-color: #A4CD19 !important;
+} 
+#header .btn-start .layer{
+    background: rgba(255,255,255,0.25);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+    transition:transform 0.2s ;
+}
+#header .btn-start:hover .layer{
+    transform: translateX(0);
+    cursor: pointer;
+}
+#header img{
+    width:600px;
+    height:400px;
+    border-radius: 20px;
+    display: block;
+    object-fit: cover;
+}
+#header .chair{
+    background:linear-gradient(45deg, #c6ff00, #00ff88) !important;
+    border-radius: 20px;
+    padding:4px;
+}
+.btn-img{
+    width:180px;
+    height:100px;
+    border:1px solid gray;
+    border-radius:5px;
+    background-color: black;
+    position: absolute;
+    left:-40px;
+    bottom:-10%;
+}
+.winner{
+    color: var(--main-color);
+}
+.players{
+    font-size: .800rem;
+}
+/* ====our-games===== */
+.games::after{
+    content:"" ;
+    background-image:linear-gradient(to left,var(--main-color),black) ;
+    width:80px;
+    height:2px;
+    position: absolute;
+    left:38%;
+    top:50%;
+}
+.games::before{
+    content:"" ;
+    background-image:linear-gradient(to right,var(--main-color),black) ;
+    width:80px;
+    height:2px;
+    position: absolute;
+    left:55%;
+    top:50%;
+}
+#our-games h6{
+color: var(--main-color);
+}
+#our-games h2{
+    font-family:"Days One", sans-serif; ;
+    }
+    .carousel-item img{
+            width: 100%;
+            height:300px;
+            object-fit: cover;
+            display: block;
+            transition: 1s all;
+    }
+    #carouselExample2 .card-item{
+        width:100%;
+    }
+    
+    #carouselExample2 img{
+        width:100%;
+        height:300px;
+        object-fit: cover;
+        display: block;
+        transition: 1s all;
+    }
+    #carouselExample3 .card-item{
+        width:100%;
+    }
+    
+    #carouselExample3 img{
+        width:100%;
+        height:300px;
+        object-fit: cover;
+        display: block;
+        transition: 1s all;
+    }
+    #carouselExample2 .carousel-control-prev{
+        width:50px;
+        height:50px;
+        border-radius: 50%;
+        border: 2px solid #878F9B;
+        /* position: absolute; */
+        top:5px;
+        left:35%;
+        color: #878F9B;
+    }    
+    #carouselExample2 .carousel-control-next{
+        width:50px;
+        height:50px;
+        border-radius: 50%;
+        border: 2px solid #878F9B;
+        /* position: absolute; */
+        top:5px;
+        left:47%;
+        color: #878F9B;
+    }
+    #our-games .card-item{
+        overflow: hidden;
+        border:2px solid transparent ;
+        border-radius:20px !important;
+    }
+    #our-games .card-item:hover{
+        border-color: var(--main-color) ;
+    }
+    #our-games .card-item:hover img{
+        transform: scale(1.1);
+    }
+.carousel-control-prev{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border: 2px solid #878F9B;
+    /* position: absolute; */
+    top:100px;
+    left:35%;
+    color: #878F9B;
+}    
+.carousel-control-next{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border: 2px solid #878F9B;
+    /* position: absolute; */
+    top:100px;
+    left:40%;
+    color: #878F9B;
+}
+.carousel-control-next:focus,
+.carousel-control-prev:focus{
+    color: var(--main-color) !important;
+    text-decoration:none !important ;
+    opacity:1;
+    outline: 0;
+}
+.carousel-control-next:focus i,
+.carousel-control-prev:focus i{
+    color: var(--main-color) !important ;
+    opacity: 1 !important;
+}
+.carousel-control-next:hover,
+.carousel-control-prev:hover{
+    border: 2px solid red !important;
+    color: var(--main-color) !important;
+}
+
+#carouselExample .btn-game{
+    width:200px;
+    height:60px;
+    color: var(--main-color);
+    border:2px solid var(--main-color);
+    position: absolute;
+    top:395px;
+    left:48%;
+    transition:0.8 all ;
+}
+#carouselExample .btn-game:hover{
+    background-color: var(--main-color);
+    border-color:2px solid var(--main-color);
+    color:black ;
+}
+#carouselExample2 .btn-game{
+    width:80%;
+    height:60px;
+    color: var(--main-color);
+    border:2px solid var(--main-color);
+    position: static;
+    display: block;
+    margin: 60px auto 0; 
+    transition:0.8 all ;
+}
+#carouselExample2 .btn-game:hover{
+    background-color: var(--main-color);
+    border-color:2px solid var(--main-color);
+    color: black !important;
+}
+
+#carouselExample3 .btn-game{
+    width:200px;
+    height:60px;
+    color: var(--main-color);
+    border:2px solid var(--main-color);
+    position: static;
+    display: block;
+    margin: 80px auto 0;
+    transform: translateX(170px);
+    /* margin: auto; */
+    transition:0.8 all ;
+    z-index: 2;
+}
+#carouselExample3 .btn-game:hover{
+    background-color: var(--main-color);
+    border-color:2px solid var(--main-color);
+    color: black !important;
+}
+#carouselExample3 .carousel-control-prev{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border: 2px solid #878F9B;
+    position: absolute;
+    top:90px;
+    left:38%;
+    color: #878F9B;
+}    
+#carouselExample3 .carousel-control-next{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border: 2px solid #878F9B;
+    position: absolute;
+    top:90px;
+    left:47%;
+    color: #878F9B;
+}
+#carouselExample .layer,
+#carouselExample2 .layer,
+#carouselExample3 .layer{
+    /* background-color:rgba(0, 0 , 0,0.8 );  */
+    background-image:linear-gradient( to bottom,transparent,var(--main-color));
+    position: absolute;
+    top: 0;
+    left: 0;
+    width:100%;
+    height: 100%;
+    opacity: 0;
+    transition: 1s all;
+}
+#carouselExample .card-item:hover,
+#carouselExample2 .card-item:hover,
+#carouselExample3 .card-item:hover{
+    border:2px solid var(--main-color);
+    border-radius: 20px;
+    cursor: pointer;
+}
+#carouselExample .card-item:hover .layer,
+#carouselExample2 .card-item:hover .layer,
+#carouselExample3 .card-item:hover .layer{
+    opacity: 1 !important;
+}
+#carouselExample .layer h3,
+#carouselExample2 .layer h3,
+#carouselExample3 .layer h3{
+    color: black;
+    position: absolute;
+    font-size: 18px;
+    left:5%;
+    bottom:5%;
+    transform: translateY(150%);
+    transition: 1s all;
+}
+#carouselExample .card-item:hover .layer h3,
+#carouselExample2 .card-item:hover .layer h3,
+#carouselExample3 .card-item:hover .layer h3{
+    transform: translateY(0%) !important;
+}
+#carouselExample .card-item .layer .icons,
+#carouselExample2 .card-item .layer .icons,
+#carouselExample3 .card-item .layer .icons{
+    transform: translateY(150%) !important;
+    transition: 1s all;
+}
+#carouselExample .card-item:hover .icons,
+#carouselExample2 .card-item:hover .icons,
+#carouselExample3 .card-item:hover .icons{
+    transform: translateY(0) !important;
+}
+#carouselExample .layer i,
+#carouselExample2 .layer i,
+#carouselExample3 .layer i{
+    color: var(--main-color);
+}
+#carouselExample .layer .layer-icon1,
+#carouselExample2 .layer .layer-icon1,
+#carouselExample3 .layer .layer-icon1{
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size:12px;
+    position: absolute;
+    left:5%;
+    top:20px;
+    transform: translateY(-100px);
+    transition:transform 1s ;
+}
+#carouselExample:hover .layer .layer-icon1,
+#carouselExample2:hover .layer .layer-icon1,
+#carouselExample3:hover .layer .layer-icon1{
+    transform: translateY(0);
+}
+#carouselExample .layer .layer-icon2,
+#carouselExample2 .layer .layer-icon2,
+#carouselExample3 .layer .layer-icon2{
+    background-color: rgba(0, 0, 0, 0.45);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size:12px;
+    position: absolute;
+    left:40%;
+    top:20px;
+    transform: translateY(-100px);
+    transition:transform 1s ;
+}
+#carouselExample:hover .layer .layer-icon2,
+#carouselExample2:hover .layer .layer-icon2,
+#carouselExample3:hover .layer .layer-icon2{
+    transform: translateY(0);
+}
+/* =====what we do======== */
+#what-do h6{
+    color: var(--main-color);
+    font-size:1rem ;
+}
+#what-do h2{
+    font-size:3rem ;
+    font-family: "Days One", sans-serif;
+}
+#what-do h2  span{
+        color: var(--main-color);
+}
+.what-do::after{
+    content:"" ;
+    background-image:linear-gradient(to left,var(--main-color),black) ;
+    width:80px;
+    height:2px;
+    position: absolute;
+    left:41%;
+    top:30%;
+}
+.what-do::before{
+    content:"" ;
+    background-image:linear-gradient(to right,var(--main-color),black) ;
+    width:80px;
+    height:2px;
+    position: absolute;
+    left:54%;
+    top:30%;
+}
+#what-do .card-item{
+    overflow: hidden;
+    height:300px;
+    background-color: #1A1A1A;
+    border:1px solid #404B5C;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: "Days One", sans-serif;
+    transition:border-color 0.2s ;
+}
+#what-do .card-item:hover{
+    border-color:var(--main-color) ;
+}
+#what-do .what-icon{
+width:70px ;
+height:70px;
+border-radius: 10px;
+background-color: #1e2228;
+font-size:25px;
+color: var(--main-color);
+transition:background-color 0.2s ,color 0.2s ;
+}
+#what-do .card-item:hover .what-icon{
+    background-color:var(--main-color) ;
+    color: black;
+}
+#what-do .card-item .triangle::before{
+    content: "";
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    width: 0;
+    height: 0;
+    border-top: 25px solid var(--main-color);
+    border-right: 25px solid transparent;
+    transform: translateX(-50px);
+    transition:translate 0.2s ;
+}
+#what-do .card-item .triangle::after{
+    content: "";
+    position: absolute;
+    bottom: 18px;
+    right: 18px;
+    width: 0;
+    height: 0;
+    border-bottom: 25px solid var(--main-color);
+    border-left: 25px solid transparent;
+    transform: translateX(50px);
+    transition:translate 0.2s ;
+}
+#what-do .card-item:hover .triangle::after,
+#what-do .card-item:hover .triangle::before{
+    transform: translateX(0);
+}
+#what-do .line{
+    /* content:"" ; */
+    background-image:linear-gradient(to right,black, #CBFE1C,black) ;
+    width:40%;
+    height:2px;
+    position: absolute;
+    bottom:270px;
+    left:30%;
+    margin: auto;
+    /* margin-bottom:100px; */
+    box-shadow:0 0 7px 2px var(--main-color) ;
+}
+#what-do .logo1 img,
+#what-do .logo2 img{
+    width:90px ;
+    border-radius:20px ;
+}
+#what-do .anim-logo{
+    background-image:radial-gradient(
+        ellipse 50% 70% at center,
+        var(--main-color) 0%,
+        rgba(160,255,0,.18) 45%,
+        transparent 75%);
+        /* padding-top: 30px; */
+}  
+/* #what-do .anim-logo .glow{
+    position: absolute;
+    top:20;
+    left: 0;
+    width: 100%;
+    height: 220px; 
+    pointer-events: none;
+}
+#what-do .anim-logo .glow::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -150px;
+
+    width: 400px;
+    height: 200px;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(195,255,0,.35) 0%,
+        rgba(195,255,0,.15) 45%,
+        transparent 80%
+    );
+
+    filter: blur(55px);
+}
+#what-do .anim-logo .glow::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -150px;
+
+    width: 400px;
+    height: 200px;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(195,255,0,.35) 0%,
+        rgba(195,255,0,.15) 20%,
+        transparent 30%
+    );
+
+    filter: blur(60px);
+} */
+#what-do .logo1{
+    animation: slide-left 15s linear infinite;
+    position: relative;
+}
+#what-do .logo1::after{
+    content: "";
+    width:100px ;
+    height:100px;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+#what-do .logo2{
+    animation: slide-right 15s linear infinite;
+}
+#what-do .logos-row::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 120px;
+    height: 100%;
+    background: linear-gradient(to right, rgb(31, 31, 39), transparent);
+    z-index: 5;
+    pointer-events: none;
+}
+
+#what-do .logos-row::after{
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 110px;
+    height: 100%;
+    background: linear-gradient(to left, rgb(31, 31, 39), transparent);
+    z-index: 5;
+    pointer-events: none;
+}
+
+@keyframes slide-left{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+}
+
+@keyframes slide-right{
+    from{transform:translateX(-50%);}
+    to{transform:translateX(0);}
+}
+/* ======our-team=== */
+#our-team h6{
+    font-size:1rem ;
+    color: var(--main-color);
+}
+#our-team h2{
+    font-size:3rem ;
+    font-family: "Days One", sans-serif;
+}
+#our-team .team::after{
+    content:"" ;
+    background-image:linear-gradient(to left,var(--main-color),black) ;
+    width:80px;
+    height:2px;
+    position: absolute;
+    left:41%;
+    top:32%;
+}
+#our-team .team::before{
+    content:"" ;
+    background-image:linear-gradient(to right,var(--main-color),black) ;
+    width:80px;
+    height:2px;
+    position: absolute;
+    left:54%;
+    top:32%;
+}
+#our-team .card-item{
+    height:350px;
+    border:2px solid transparent ;
+    border-radius:20px; 
+    overflow: hidden;
+}
+#our-team h3{
+    font-family: "Days One", sans-serif;
+    font-size: 1.25rem;
+}
+#our-team .card-item .card-content{
+    bottom:10px;
+    left:20px;
+}
+#our-team .card-item .card-content span{
+    font-size:0.875rem;
+    transition:color 0.8s;
+}
+#our-team .card-item:hover span{
+    color: var(--main-color);
+}
+#our-team .card-item .card-content p{
+    font-size:12px;
+color:     
+oklch(0.707 0.022 261.325);
+}
+#our-team .card-item .phantom{
+    font-size: 1.125rem;
+    bottom:50px;
+    right:0px;
+    transform: rotate(90deg);
+    transition:color 0.8s;
+}
+#our-team .card-item:hover .phantom{
+    color: var(--main-color);
+}
+#our-team .card-item img{
+    display: block;
+    border-radius: 20px;
+    object-fit: cover;
+    width: 100%;
+    height:350px !important;
+    filter: grayscale(100%);
+    transition:filter 0.8s ;
+}
+#our-team .card-item:hover img{
+    filter: grayscale(0);
+}
+#our-team .card-item:hover{
+    cursor: pointer;
+}
+#our-team .card-item .layer{
+    background-color:rgba(0, 0, 0, 0.6) ;
+    width: 100%;
+    height:350px ;
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* border-radius: 20px; */
+    transform: translateY(0);
+    transition:transform 0.8s ;
+}
+#our-team .card-item:hover .layer{
+    transform: translateY(-100%);
+}
+/* =====contact-us===== */
+#contact-us{
+    background-color: #0D131D;
+}
+#contact-us h6{
+    color: var(--main-color);
+    font-size: 1rem;
+}
+#contact-us h2{
+    font-size:3rem;
+    font-family: "Days One", sans-serif;
+}
+#contact-us p{
+    font-size:1.25rem;
+    color:oklch(0.707 0.022 261.325) ;
+}
+#contact-us .contact::after{
+    content:"" ;
+    background-image:linear-gradient(to left,var(--main-color),black) ;
+    width:70px;
+    height:2px;
+    position: absolute;
+    left:41%;
+    top:45%;
+}
+#contact-us .contact::before{
+    content:"" ;
+    background-image:linear-gradient(to right,var(--main-color),black) ;
+    width:70px;
+    height:2px;
+    position: absolute;
+    left:54%;
+    top:45%;
+}
+#contact-us .card-item{
+    width:100%;
+    height:150px;
+    border-radius: 20px;
+    background-color: #1E2939;
+}
+#contact-us .card-item .contact-icon{
+    width:70px;
+    height:70px;
+    border-radius: 50%;
+    background-color:var(--main-color) ;
+    color: black;
+    margin-top:35px;
+}
+#contact-us .card-item h3{
+    font-family: "Days One", sans-serif;
+    font-size:1.25rem;
+}
+#contact-us .card-item p{
+    font-size:1rem;
+}
+#contact-us .card-community{
+    width:100%;
+    height:220px;
+    border-radius: 20px;
+    color: black;
+    background-image:linear-gradient(to right, #C6FD26 10%,#5AE769) ;
+}
+#contact-us .card-community h3{
+    font-family: "Days One", sans-serif;
+    font-size:1.5rem;
+}
+#contact-us .card-community .community-icon .com-icon{
+width:50px;
+height:50px;
+border-radius: 50%;
+background-color:black ;
+color:var(--main-color);
+font-size:1.25rem;
+transition:background-color 0.3s ;
+}
+#contact-us .card-community .community-icon .com-icon:hover{
+    background-color: #2F3D19;
+    cursor: pointer;
+}
+#contact-us .input-card{
+    width:100%;
+    height:900px;
+    background-color: #1E2939;
+    border-radius: 20px;
+}
+#contact-us .input-card h3{
+    font-family: "Days One", sans-serif;
+    font-size:1.5rem;
+}
+#contact-us .input-card label{
+    font-size:0.875rem;
+    font-weight: 700;
+}
+#contact-us .input-card input{
+    font-size:1rem;
+    background-color: #364153;
+    border:1px solid #404C5C ;
+}
+#contact-us .input-card input:focus,
+#contact-us .input-card textarea:focus,
+#contact-us .input-card .subject:focus{
+    outline: none;
+    border:2px solid var(--main-color);
+    box-shadow: none;
+}
+#contact-us .input-card .e-mail,
+#contact-us .input-card .subject{
+    width:87% !important;
+}
+#contact-us .input-card .subject{
+    background-color: #364153;
+    border:1px solid #404C5C ;
+}
+#contact-us .input-card textarea{
+    font-size:1rem;
+    background-color: #364153;
+    border:1px solid #404C5C ;
+    resize: none;
+}
+#contact-us .input-card .square{
+width: 20px;
+height: 20px;
+border-radius: 3px;
+background-color: white;
+}
+#contact-us .input-card p{
+    font-size: 0.875rem;
+}
+#contact-us .input-card .send-mess{
+    width: 82%;
+    height:60px;
+    border-radius: 10px;
+    background-color:#CBFE1C;
+    color: black;
+    font-size:1.125rem;
+    font-family: "Days One", sans-serif;
+}
+#contact-us .input-card .send-mess .layer{
+    background: rgba(255,255,255,0.25); 
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+    transition:transform 0.2s ;
+}
+#contact-us .input-card .send-mess:hover .layer{
+    transform: translateX(0);
+    cursor: pointer;
+}
+#contact-us .input-card hr{
+    width: 82%;
+    margin-top: 40px;
+}
+#contact-us .input-card .m-info h3{
+    color: var(--main-color);
+}
+#contact-us .input-card .m-info span{
+    color:
+    oklch(0.707 0.022 261.325);
+    font-size: 0.875rem;
+}
+/* =====footer==== */
+#footer{
+    min-height:70vh;
+}
+#footer .footer-links p{
+    font-size: 1rem;
+}
+#footer .footer-links .gamed{
+    font-size:1.25rem;
+}
+#footer .footer-icon i{
+    color: #878F9B;
+    font-size: 20px;
+}
+#footer .footer-icon i:hover{
+    color: var(--main-color);
+}
+#footer .game a{
+    text-decoration: none;
+    color:
+    oklch(0.707 0.022 261.325) ;
+}
+#footer .game a:hover{
+    color:var(--main-color) ;
+}
+#footer .tourn li{
+    text-decoration: none;
+    color:
+    oklch(0.707 0.022 261.325) ;
+}
+#footer .tourn li:hover{
+    color:var(--main-color) ;
+}
+#footer .h-color{
+    font-family: "Days One", sans-serif;
+}
+#footer .copyright p{
+    font-size: 1rem;
+}
+#footer .copyright a{
+    text-decoration: none;
+    color:
+    oklch(0.707 0.022 261.325) ;
+    padding-right: 10px;
+}
+#footer .copyright a:hover{
+    color: var(--main-color);
+}
